@@ -1,0 +1,47 @@
+# Composer
+/vendor/
+composer.lock
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Docker volumes
+pgdata/
+
+# Logs and cache
+logs/
+*.log
+cache/
+tmp/
+
+# Build artifacts
+build/
+dist/
+*.tar.gz
+*.zip
+
+# Testing
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+
+# Misc
+node_modules/
+npm-debug.log
+yarn-error.log
